@@ -136,27 +136,27 @@ import java.util.\*;
 
 public class Main {
 
-&nbsp;   public static void main(String\[] args) {
+   public static void main(String\[] args) {
 
-&nbsp;       Scanner sc = new Scanner(System.in);
+       Scanner sc = new Scanner(System.in);
 
-&nbsp;       long n = sc.nextLong();
-
-
-
-&nbsp;       long ans = 0;
-
-&nbsp;       for (long a = 1; a \* a <= n; a++) {
-
-&nbsp;           ans += (n / a) - a + 1;
-
-&nbsp;       }
+       long n = sc.nextLong();
 
 
 
-&nbsp;       System.out.println(ans);
+       long ans = 0;
 
-&nbsp;   }
+       for (long a = 1; a \* a <= n; a++) {
+
+           ans += (n / a) - a + 1;
+
+       }
+
+
+
+       System.out.println(ans);
+
+   }
 
 }
 
